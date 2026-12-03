@@ -1,0 +1,14 @@
+# C specific ignores
+.cache/
+
+compile_commands.json
+
+# build files
+bin/data-structures
+bin/data-structures-tests
+*.o
+
+# Editor ignores
+.ignore
+
+
