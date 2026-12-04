@@ -1,7 +1,7 @@
 #ifndef DENSE_ARRAY_TEST_IMPLEMENTATION
 #define DENSE_ARRAY_TEST_IMPLEMENTATION
 
-#include "dense-array/static.h"
+#include "static.h"
 #include <assert.h>
 #include <stdio.h>
 
