@@ -15,8 +15,10 @@ typedef enum {
   DENSE_ARRAY_ERROR_OVER_CAPACITY,
   DENSE_ARRAY_ERROR_NOT_EXIST,
   DENSE_ARRAY_ERROR_EMPTY,
+  DENSE_ARRAY_ERROR_OUT_UNINITIALIZED
 } DenseArrayError;
 
+DenseArray dense_array_init();
 DenseArrayError dense_array_push(DenseArray *arr, int item);
 DenseArrayError dense_array_ordered_remove(DenseArray *arr, int index);
 DenseArrayError dense_array_unordered_remove(DenseArray *arr, int index);
