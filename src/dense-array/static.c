@@ -18,12 +18,17 @@ static inline DenseArrayError validate_index(const DenseArray *arr, int index) {
   return DENSE_ARRAY_OK;
 }
 
+DenseArray dense_array_init() {
+  DenseArray arr = {0};
+  return arr;
+}
+
 DenseArrayError dense_array_push(DenseArray *arr, int item) {
   if (arr == NULL) {
     return DENSE_ARRAY_ERROR_UNINITIALIZED;
   }
 
-  if (arr->size == DENSE_ARRAY_CAPACITY) {
+  if (arr->size >= DENSE_ARRAY_CAPACITY) {
     return DENSE_ARRAY_ERROR_OVER_CAPACITY;
   }
 
